@@ -74,6 +74,8 @@ textarea{resize:vertical}
   @page{size:A4 landscape;margin:10mm}
 }
 </style>
+<link rel="stylesheet" href="https://manabitane.jp/portal/share.css">
+<script defer src="https://manabitane.jp/portal/share.js"></script>
 </head>
 <body>
 <div id="root"></div>
@@ -441,6 +443,7 @@ function App(){
           </div>
         </div>
 
+        <div><button type="button" className="mb-share" data-share-url="https://manabitane.jp/Sekigae/" data-share-title="席替えルーレット" data-share-kind="material" hidden>この教材を共有</button></div>
         {/* タブ */}
         <div style={{display:'flex',gap:2,background:'#F3F4F6',borderRadius:9,padding:3,flexShrink:0}}>
           {TABS.map((t,i)=><button key={i} onClick={()=>setTab(i)} style={{flex:1,padding:'4px 0',borderRadius:6,fontSize:10,fontWeight:'bold',border:'none',cursor:'pointer',background:tab===i?'#ffffff':'transparent',color:tab===i?'#F43F5E':'#9CA3AF',boxShadow:tab===i?'0 1px 4px rgba(0,0,0,0.1)':'none',transition:'all 0.12s'}}>{t}</button>)}
